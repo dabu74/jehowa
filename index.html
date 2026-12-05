@@ -89,7 +89,7 @@
 </head>
 <body class="min-h-screen flex flex-col selection:bg-amber-200 selection:text-stone-900">
 
-  <!-- GÓRNY PASEK NAWIGACJI + POWIĘKSZANIE TEKSTU + SKRÓT DO DODATKU C4 -->
+  <!-- GÓRNY PASEK NAWIGACJI + POWIĘKSZANIE TEKSTU -->
   <header class="sticky top-0 z-50 bg-[#FAF7F2]/95 backdrop-blur-md border-b border-stone-300 shadow-sm">
     <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2">
       <a href="#" class="flex items-center gap-2.5">
@@ -106,7 +106,7 @@
         </div>
       </a>
 
-      <div class="flex flex-wrap items-center gap-2">
+      <div class="flex items-center gap-2">
         <!-- PRZYCISKI POWIĘKSZANIA TEKSTU NA SMARTFONY -->
         <div class="flex items-center gap-1 bg-stone-200/90 p-1 rounded-xl border border-stone-300" role="group" aria-label="Powiększanie tekstu">
           <span class="text-xs font-semibold text-stone-700 px-1.5 hidden sm:inline">Tekst:</span>
@@ -116,14 +116,11 @@
           <button type="button" onclick="setFontScale('xl')" data-scale-btn="xl" class="scale-btn px-3 py-1 rounded-lg text-lg font-extrabold transition" title="Bardzo duży tekst">A++</button>
         </div>
 
-        <a href="https://www.jw.org/finder?wtlocale=P&docid=1001070244&srcid=share" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-[#2A528A] hover:bg-[#1D3B66] text-white text-xs sm:text-sm font-bold transition shadow-sm">
-          Dodatek C4 (JW.ORG) ↗
-        </a>
         <a href="#cel-publikacji" class="hidden lg:inline-flex px-3.5 py-2 rounded-xl bg-amber-800 hover:bg-amber-900 text-white text-xs sm:text-sm font-bold transition">
           Cel publikacji i Dekret 2008
         </a>
-        <a href="#jw-sources" class="hidden md:inline-flex px-3.5 py-2 rounded-xl bg-stone-800 hover:bg-stone-900 text-white text-xs sm:text-sm font-bold transition">
-          Wszystkie źródła JW.ORG
+        <a href="#jw-sources" class="hidden md:inline-flex px-3.5 py-2 rounded-xl bg-[#2A528A] hover:bg-[#1D3B66] text-white text-xs sm:text-sm font-bold transition">
+          Źródła JW.ORG
         </a>
       </div>
     </div>
@@ -151,12 +148,12 @@
           <div class="text-2xl sm:text-3xl font-display font-bold text-amber-900">2008 r. ↓</div>
           <div class="text-xs sm:text-sm font-semibold text-amber-950">Dekret Watykanu a Biblia</div>
         </a>
-        <a href="https://www.jw.org/finder?wtlocale=P&docid=1001070244&srcid=share" target="_blank" rel="noopener noreferrer" class="bg-[#EDF3FA] hover:bg-blue-100/90 p-3.5 rounded-2xl border-2 border-[#2A528A]/40 shadow-sm transition block">
-          <div class="text-2xl sm:text-3xl font-display font-bold text-[#2A528A]">Dodatek C4 ↗</div>
-          <div class="text-xs sm:text-sm font-semibold text-[#1D3B66]">Starożytne przekłady (JW.ORG)</div>
-        </a>
-        <a href="#jw-sources" class="bg-white hover:bg-stone-50 p-3.5 rounded-2xl border border-stone-300 shadow-sm transition block">
-          <div class="text-2xl sm:text-3xl font-display font-bold text-stone-900">JW.ORG ↓</div>
+        <div class="bg-white p-3.5 rounded-2xl border border-stone-300 shadow-sm">
+          <div class="text-2xl sm:text-3xl font-display font-bold text-stone-900">1563–2004</div>
+          <div class="text-xs sm:text-sm font-semibold text-stone-700">450 lat tradycji w Polsce</div>
+        </div>
+        <a href="#jw-sources" class="bg-[#EDF3FA] hover:bg-blue-100/80 p-3.5 rounded-2xl border border-blue-200 shadow-sm transition block">
+          <div class="text-2xl sm:text-3xl font-display font-bold text-[#2A528A]">JW.ORG ↓</div>
           <div class="text-xs sm:text-sm font-semibold text-stone-700">Dodatki A4, A5, C4 i Biblioteka</div>
         </a>
       </div>
@@ -216,14 +213,9 @@
                 Cytaty z <strong>Pisma Świętego w Przekładzie Nowego Świata</strong> (opublikowanego w serwisie <strong>JW.ORG</strong>), które wykazują, że wolą Boga jest używanie, głoszenie i uświęcanie Jego imienia, a nie jego ukrywanie:
               </p>
             </div>
-            <div class="flex flex-wrap gap-2 shrink-0">
-              <a href="https://www.jw.org/finder?wtlocale=P&docid=1001070244&srcid=share" target="_blank" rel="noopener noreferrer" class="touch-btn px-4 py-2.5 rounded-xl bg-amber-800 hover:bg-amber-900 text-white font-bold text-xs sm:text-sm transition">
-                Dodatek C4 na JW.ORG ↗
-              </a>
-              <a href="https://www.jw.org/pl/biblioteka/biblia/biblia-do-studium/ksiegi/" target="_blank" rel="noopener noreferrer" class="touch-btn px-4 py-2.5 rounded-xl bg-[#2A528A] hover:bg-[#1D3B66] text-white font-bold text-xs sm:text-sm transition">
-                Czytaj Biblię na JW.ORG ↗
-              </a>
-            </div>
+            <a href="https://www.jw.org/pl/biblioteka/biblia/biblia-do-studium/ksiegi/" target="_blank" rel="noopener noreferrer" class="touch-btn shrink-0 px-4 py-2.5 rounded-xl bg-[#2A528A] hover:bg-[#1D3B66] text-white font-bold text-xs sm:text-sm transition">
+              Czytaj Biblię na JW.ORG ↗
+            </a>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -407,19 +399,16 @@
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
-        <!-- DODATEK C4 (WYRÓŻNIONY SKRÓT) -->
-        <article class="bg-white rounded-2xl border-2 border-[#2A528A] p-5 shadow-md flex flex-col justify-between relative">
+        <!-- DODATEK C4 -->
+        <article class="bg-white rounded-2xl border-2 border-[#2A528A] p-5 shadow-md flex flex-col justify-between">
           <div>
-            <div class="flex items-center justify-between gap-2">
-              <span class="text-xs font-bold text-[#2A528A] uppercase">Przekład Nowego Świata • Dodatek C4</span>
-              <span class="px-2 py-0.5 rounded bg-blue-100 text-[#1D3B66] text-[11px] font-bold">Skrót bezpośredni</span>
-            </div>
+            <span class="text-xs font-bold text-[#2A528A] uppercase">Pismo Święte w Przekładzie Nowego Świata</span>
             <h3 class="font-display font-bold text-2xl text-stone-900 mt-1 mb-2">Dodatek C4: Występowanie imienia Bożego w starożytnych przekładach greckich</h3>
             <p class="text-stone-700 text-sm sm:text-base mb-4">
               Szczegółowy wykaz i dokumentacja starożytnych rękopisów greckich (m.in. Septuaginty, przekładów Akwili, Symmachusa i Teodocjona), w których zachowano tetragram (יהוה) lub imię Boże.
             </p>
           </div>
-          <a href="https://www.jw.org/finder?wtlocale=P&docid=1001070244&srcid=share" target="_blank" rel="noopener noreferrer" class="touch-btn w-full rounded-xl bg-[#2A528A] hover:bg-[#1D3B66] text-white font-bold text-sm sm:text-base px-4 py-3 transition shadow-sm">
+          <a href="https://www.jw.org/finder?wtlocale=P&docid=1001070244&srcid=share" target="_blank" rel="noopener noreferrer" class="touch-btn w-full rounded-xl bg-[#2A528A] hover:bg-[#1D3B66] text-white font-bold text-sm sm:text-base px-4 py-3 transition">
             Otwórz Dodatek C4 na JW.ORG ↗
           </a>
         </article>
