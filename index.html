@@ -8,8 +8,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
-  <!-- Favicon bezpośrednio w kodzie (Base64) -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTYiIGZpbGw9IiM4QzVBMkIiLz48dGV4dCB4PSI1MCUiIHk9IjU0JSIgZm9udC1zaXplPSIyOCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiI+15nXlNeV15Q8L3RleHQ+PC9zdmc+">
   <script>
     tailwind.config = {
       theme: {
@@ -91,7 +89,7 @@
 </head>
 <body class="min-h-screen flex flex-col selection:bg-amber-200 selection:text-stone-900">
 
-  <!-- GÓRNY PASEK NAWIGACJI + POWIĘKSZANIE TEKSTU -->
+  <!-- GÓRNY PASEK NAWIGACJI + POWIĘKSZANIE TEKSTU + SKRÓT DO DODATKU C4 -->
   <header class="sticky top-0 z-50 bg-[#FAF7F2]/95 backdrop-blur-md border-b border-stone-300 shadow-sm">
     <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2">
       <a href="#" class="flex items-center gap-2.5">
@@ -108,7 +106,7 @@
         </div>
       </a>
 
-      <div class="flex items-center gap-2">
+      <div class="flex flex-wrap items-center gap-2">
         <!-- PRZYCISKI POWIĘKSZANIA TEKSTU NA SMARTFONY -->
         <div class="flex items-center gap-1 bg-stone-200/90 p-1 rounded-xl border border-stone-300" role="group" aria-label="Powiększanie tekstu">
           <span class="text-xs font-semibold text-stone-700 px-1.5 hidden sm:inline">Tekst:</span>
@@ -118,11 +116,14 @@
           <button type="button" onclick="setFontScale('xl')" data-scale-btn="xl" class="scale-btn px-3 py-1 rounded-lg text-lg font-extrabold transition" title="Bardzo duży tekst">A++</button>
         </div>
 
+        <a href="https://www.jw.org/finder?wtlocale=P&docid=1001070244&srcid=share" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-[#2A528A] hover:bg-[#1D3B66] text-white text-xs sm:text-sm font-bold transition shadow-sm">
+          Dodatek C4 (JW.ORG) ↗
+        </a>
         <a href="#cel-publikacji" class="hidden lg:inline-flex px-3.5 py-2 rounded-xl bg-amber-800 hover:bg-amber-900 text-white text-xs sm:text-sm font-bold transition">
           Cel publikacji i Dekret 2008
         </a>
-        <a href="#jw-sources" class="hidden md:inline-flex px-3.5 py-2 rounded-xl bg-[#2A528A] hover:bg-[#1D3B66] text-white text-xs sm:text-sm font-bold transition">
-          Źródła JW.ORG
+        <a href="#jw-sources" class="hidden md:inline-flex px-3.5 py-2 rounded-xl bg-stone-800 hover:bg-stone-900 text-white text-xs sm:text-sm font-bold transition">
+          Wszystkie źródła JW.ORG
         </a>
       </div>
     </div>
@@ -150,19 +151,19 @@
           <div class="text-2xl sm:text-3xl font-display font-bold text-amber-900">2008 r. ↓</div>
           <div class="text-xs sm:text-sm font-semibold text-amber-950">Dekret Watykanu a Biblia</div>
         </a>
-        <div class="bg-white p-3.5 rounded-2xl border border-stone-300 shadow-sm">
-          <div class="text-2xl sm:text-3xl font-display font-bold text-stone-900">1563–2004</div>
-          <div class="text-xs sm:text-sm font-semibold text-stone-700">450 lat tradycji w Polsce</div>
-        </div>
-        <a href="#jw-sources" class="bg-[#EDF3FA] hover:bg-blue-100/80 p-3.5 rounded-2xl border border-blue-200 shadow-sm transition block">
-          <div class="text-2xl sm:text-3xl font-display font-bold text-[#2A528A]">JW.ORG ↗</div>
-          <div class="text-xs sm:text-sm font-semibold text-stone-700">Wersety i Biblioteka</div>
+        <a href="https://www.jw.org/finder?wtlocale=P&docid=1001070244&srcid=share" target="_blank" rel="noopener noreferrer" class="bg-[#EDF3FA] hover:bg-blue-100/90 p-3.5 rounded-2xl border-2 border-[#2A528A]/40 shadow-sm transition block">
+          <div class="text-2xl sm:text-3xl font-display font-bold text-[#2A528A]">Dodatek C4 ↗</div>
+          <div class="text-xs sm:text-sm font-semibold text-[#1D3B66]">Starożytne przekłady (JW.ORG)</div>
+        </a>
+        <a href="#jw-sources" class="bg-white hover:bg-stone-50 p-3.5 rounded-2xl border border-stone-300 shadow-sm transition block">
+          <div class="text-2xl sm:text-3xl font-display font-bold text-stone-900">JW.ORG ↓</div>
+          <div class="text-xs sm:text-sm font-semibold text-stone-700">Dodatki A4, A5, C4 i Biblioteka</div>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- NOWA SEKCJA: CEL PUBLIKACJI KOMPENDIUM A ZAKAZ Z 2008 ROKU ORAZ WERSETY Z BIBLII JW.ORG -->
+  <!-- SEKCJA: CEL PUBLIKACJI KOMPENDIUM A ZAKAZ Z 2008 ROKU ORAZ WERSETY Z BIBLII JW.ORG -->
   <section id="cel-publikacji" class="max-w-7xl mx-auto w-full px-3 sm:px-6 pt-8 pb-4">
     <div class="bg-white rounded-2xl border-2 border-amber-700/40 shadow-md overflow-hidden">
       <div class="bg-gradient-to-r from-[#8C5A2B] to-[#5E3A18] text-white px-5 sm:px-8 py-5">
@@ -215,9 +216,14 @@
                 Cytaty z <strong>Pisma Świętego w Przekładzie Nowego Świata</strong> (opublikowanego w serwisie <strong>JW.ORG</strong>), które wykazują, że wolą Boga jest używanie, głoszenie i uświęcanie Jego imienia, a nie jego ukrywanie:
               </p>
             </div>
-            <a href="https://www.jw.org/pl/biblioteka/biblia/biblia-wydanie-do-studium/ksiegi/" target="_blank" rel="noopener noreferrer" class="touch-btn shrink-0 px-4 py-2.5 rounded-xl bg-[#2A528A] hover:bg-[#1D3B66] text-white font-bold text-xs sm:text-sm transition">
-              Czytaj Biblię na JW.ORG ↗
-            </a>
+            <div class="flex flex-wrap gap-2 shrink-0">
+              <a href="https://www.jw.org/finder?wtlocale=P&docid=1001070244&srcid=share" target="_blank" rel="noopener noreferrer" class="touch-btn px-4 py-2.5 rounded-xl bg-amber-800 hover:bg-amber-900 text-white font-bold text-xs sm:text-sm transition">
+                Dodatek C4 na JW.ORG ↗
+              </a>
+              <a href="https://www.jw.org/pl/biblioteka/biblia/biblia-do-studium/ksiegi/" target="_blank" rel="noopener noreferrer" class="touch-btn px-4 py-2.5 rounded-xl bg-[#2A528A] hover:bg-[#1D3B66] text-white font-bold text-xs sm:text-sm transition">
+                Czytaj Biblię na JW.ORG ↗
+              </a>
+            </div>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -225,7 +231,7 @@
             <div class="bg-[#EDF3FA]/80 rounded-xl p-4 border-l-4 border-[#2A528A]">
               <div class="flex items-center justify-between mb-1">
                 <span class="font-bold text-[#1D3B66] text-sm sm:text-base">Wyjścia 3:15 (Imię Boże ma być pamiętane na zawsze)</span>
-                <a href="https://www.jw.org/pl/szukaj/?q=Wyj%C5%9Bcia+3%3A15" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#2A528A] underline">JW.ORG ↗</a>
+                <a href="https://www.jw.org/pl/biblioteka/biblia/biblia-do-studium/ksiegi/wyjscia/3/#v2003015" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#2A528A] underline">JW.ORG ↗</a>
               </div>
               <blockquote class="quote-text text-stone-900">
                 „Potem Bóg jeszcze raz przemówił do Mojżesza: ‚Tak powiesz Izraelitom: „<span class="divine-name">Jehowa</span>, Bóg waszych praojców, Bóg Abrahama, Bóg Izaaka i Bóg Jakuba, posłał mnie do was”. <strong>To jest moje imię na zawsze i pod tym imieniem mają mnie pamiętać z pokolenia na pokolenie</strong>’”.
@@ -236,7 +242,7 @@
             <div class="bg-[#EDF3FA]/80 rounded-xl p-4 border-l-4 border-[#2A528A]">
               <div class="flex items-center justify-between mb-1">
                 <span class="font-bold text-[#1D3B66] text-sm sm:text-base">Izajasza 42:8 i Psalm 83:18 (Wyłączność imienia Jehowa)</span>
-                <a href="https://www.jw.org/pl/szukaj/?q=Izajasza+42%3A8+i+Psalm+83%3A18&link=%2Fresults%2FP%2Fall%3Fsort%3Drel%26q%3D" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#2A528A] underline">JW.ORG ↗</a>
+                <a href="https://www.jw.org/pl/biblioteka/biblia/biblia-do-studium/ksiegi/izajasza/42/#v23042008" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#2A528A] underline">JW.ORG ↗</a>
               </div>
               <blockquote class="quote-text text-stone-900">
                 „<strong>Ja jestem <span class="divine-name">Jehowa</span>. To jest moje imię</strong>; swojej chwały nie oddam nikomu innemu ani swojej sławy rzeźbionym wizerunkom” (Iz 42:8).<br/>
@@ -248,7 +254,7 @@
             <div class="bg-[#EDF3FA]/80 rounded-xl p-4 border-l-4 border-[#2A528A]">
               <div class="flex items-center justify-between mb-1">
                 <span class="font-bold text-[#1D3B66] text-sm sm:text-base">Rzymian 10:13 i Joela 2:32 (Wzywanie imienia warunkiem wybawienia)</span>
-                <a href="https://www.jw.org/pl/szukaj/?q=Rzymian+10%3A13+i+Joela+2%3A32" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#2A528A] underline">JW.ORG ↗</a>
+                <a href="https://www.jw.org/pl/biblioteka/biblia/biblia-do-studium/ksiegi/rzymian/10/#v45010013" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#2A528A] underline">JW.ORG ↗</a>
               </div>
               <blockquote class="quote-text text-stone-900">
                 „Bo <strong>‚każdy, kto wzywa imienia <span class="divine-name">Jehowy</span>, będzie wybawiony’</strong>. Jak jednak mają wzywać Tego, w którego nie uwierzyli? I jak mają uwierzyć w Tego, o którym nie słyszeli?” (Rz 10:13, 14).
@@ -259,7 +265,7 @@
             <div class="bg-[#EDF3FA]/80 rounded-xl p-4 border-l-4 border-[#2A528A]">
               <div class="flex items-center justify-between mb-1">
                 <span class="font-bold text-[#1D3B66] text-sm sm:text-base">Jeremiasza 23:27 (Potępienie prób zatarcia imienia Bożego)</span>
-                <a href="https://www.jw.org/pl/szukaj/?q=Jeremiasza+23%3A27&link=%2Fresults%2FP%2Fall%3Fsort%3Drel%26q%3D" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#2A528A] underline">JW.ORG ↗</a>
+                <a href="https://www.jw.org/pl/biblioteka/biblia/biblia-do-studium/ksiegi/jeremiasza/23/#v24023027" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#2A528A] underline">JW.ORG ↗</a>
               </div>
               <blockquote class="quote-text text-stone-900">
                 „Myślą oni, że za pomocą snów, które jeden opowiada drugiemu, <strong>sprawią, iż mój lud zapomni o moim imieniu, tak jak ich ojcowie zapomnieli o moim imieniu przez Baala</strong>” (por. <em>Baal</em> – dosł. „pan / właściciel”).
@@ -270,7 +276,7 @@
             <div class="bg-[#EDF3FA]/80 rounded-xl p-4 border-l-4 border-[#2A528A]">
               <div class="flex items-center justify-between mb-1">
                 <span class="font-bold text-[#1D3B66] text-sm sm:text-base">Mateusza 6:9 oraz Jana 17:6, 26 (Przykład Jezusa Chrystusa)</span>
-                <a href="https://www.jw.org/pl/szukaj/?q=Mateusza+6%3A9+oraz+Jana+17%3A6%2C+26&link=%2Fresults%2FP%2Fall%3Fsort%3Drel%26q%3D" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#2A528A] underline">JW.ORG ↗</a>
+                <a href="https://www.jw.org/pl/biblioteka/biblia/biblia-do-studium/ksiegi/jana/17/#v43017006" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#2A528A] underline">JW.ORG ↗</a>
               </div>
               <blockquote class="quote-text text-stone-900">
                 „Macie więc modlić się w ten sposób: ‚Nasz Ojcze w niebiosach, <strong>niech będzie uświęcone Twoje imię</strong>’” (Mt 6:9).<br/>
@@ -282,7 +288,7 @@
             <div class="bg-[#EDF3FA]/80 rounded-xl p-4 border-l-4 border-[#2A528A]">
               <div class="flex items-center justify-between mb-1">
                 <span class="font-bold text-[#1D3B66] text-sm sm:text-base">Izajasza 12:4 i Malachiasza 3:16 (Rozgłaszanie i rozmyślanie o imieniu)</span>
-                <a href="https://www.jw.org/pl/szukaj/?q=Izajasza+12%3A4+i+Malachiasza+3%3A16&link=%2Fresults%2FP%2Fall%3Fsort%3Drel%26q%3D" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#2A528A] underline">JW.ORG ↗</a>
+                <a href="https://www.jw.org/pl/biblioteka/biblia/biblia-do-studium/ksiegi/malachiasza/3/#v39003016" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#2A528A] underline">JW.ORG ↗</a>
               </div>
               <blockquote class="quote-text text-stone-900">
                 „<strong>Składajcie podziękowania <span class="divine-name">Jehowie</span>, wzywajcie Jego imienia</strong> (...) Przypominajcie, że Jego imię jest wywyższone” (Iz 12:4).<br/>
@@ -401,6 +407,23 @@
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+        <!-- DODATEK C4 (WYRÓŻNIONY SKRÓT) -->
+        <article class="bg-white rounded-2xl border-2 border-[#2A528A] p-5 shadow-md flex flex-col justify-between relative">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-bold text-[#2A528A] uppercase">Przekład Nowego Świata • Dodatek C4</span>
+              <span class="px-2 py-0.5 rounded bg-blue-100 text-[#1D3B66] text-[11px] font-bold">Skrót bezpośredni</span>
+            </div>
+            <h3 class="font-display font-bold text-2xl text-stone-900 mt-1 mb-2">Dodatek C4: Występowanie imienia Bożego w starożytnych przekładach greckich</h3>
+            <p class="text-stone-700 text-sm sm:text-base mb-4">
+              Szczegółowy wykaz i dokumentacja starożytnych rękopisów greckich (m.in. Septuaginty, przekładów Akwili, Symmachusa i Teodocjona), w których zachowano tetragram (יהוה) lub imię Boże.
+            </p>
+          </div>
+          <a href="https://www.jw.org/finder?wtlocale=P&docid=1001070244&srcid=share" target="_blank" rel="noopener noreferrer" class="touch-btn w-full rounded-xl bg-[#2A528A] hover:bg-[#1D3B66] text-white font-bold text-sm sm:text-base px-4 py-3 transition shadow-sm">
+            Otwórz Dodatek C4 na JW.ORG ↗
+          </a>
+        </article>
+
         <article class="bg-white rounded-2xl border border-blue-200 p-5 shadow-sm flex flex-col justify-between">
           <div>
             <span class="text-xs font-bold text-[#2A528A] uppercase">Pismo Święte w Przekładzie Nowego Świata</span>
@@ -409,7 +432,7 @@
               Omówienie występowania tetragramu (יהוה) blisko 7000 razy w tekstach oryginalnych oraz historia użycia formy „Jehowa” w polskich przekładach Biblii (m.in. Biblia brzeska 1563, Biblia nieświeska 1572, Biblia gdańska 1632).
             </p>
           </div>
-          <a href="https://www.jw.org/pl/biblioteka/biblia/biblia-wydanie-do-studium/dodatek-a/tetragram-imie-boze/" target="_blank" rel="noopener noreferrer" class="touch-btn w-full rounded-xl bg-[#2A528A] hover:bg-[#1D3B66] text-white font-bold text-sm sm:text-base px-4 py-3 transition">
+          <a href="https://www.jw.org/pl/biblioteka/biblia/biblia-do-studium/dodatek-a/imie-boze-w-pismach-hebrajskich/" target="_blank" rel="noopener noreferrer" class="touch-btn w-full rounded-xl bg-[#2A528A] hover:bg-[#1D3B66] text-white font-bold text-sm sm:text-base px-4 py-3 transition">
             Otwórz Dodatek A4 na JW.ORG ↗
           </a>
         </article>
@@ -422,7 +445,7 @@
               Wyjaśnienie, dlaczego wielu tłumaczy Nowego Testamentu (w tym Szymon Budny już w 1574 roku w przekładzie Ewangelii Mateusza) używało imienia Jehowa.
             </p>
           </div>
-          <a href="https://www.jw.org/pl/biblioteka/biblia/biblia-wydanie-do-studium/dodatek-a/imie-boze-chrzescijanskie-pisma-greckie/" target="_blank" rel="noopener noreferrer" class="touch-btn w-full rounded-xl bg-[#2A528A] hover:bg-[#1D3B66] text-white font-bold text-sm sm:text-base px-4 py-3 transition">
+          <a href="https://www.jw.org/pl/biblioteka/biblia/biblia-do-studium/dodatek-a/imie-boze-w-chrzescijanskich-pismach-greckich/" target="_blank" rel="noopener noreferrer" class="touch-btn w-full rounded-xl bg-[#2A528A] hover:bg-[#1D3B66] text-white font-bold text-sm sm:text-base px-4 py-3 transition">
             Otwórz Dodatek A5 na JW.ORG ↗
           </a>
         </article>
@@ -435,7 +458,7 @@
               Szczegółowa analiza filologiczna, archeologiczna i historyczna dotycząca imienia Bożego, jego znaczenia oraz wymowy w językach nowożytnych.
             </p>
           </div>
-          <a href="https://www.jw.org/pl/biblioteka/ksi%C4%85%C5%BCki/Wnikliwe-poznawanie-Pism/Jehowa/" target="_blank" rel="noopener noreferrer" class="touch-btn w-full rounded-xl bg-[#2A528A] hover:bg-[#1D3B66] text-white font-bold text-sm sm:text-base px-4 py-3 transition">
+          <a href="https://wol.jw.org/pl/wol/d/r12/lp-p/1200002391" target="_blank" rel="noopener noreferrer" class="touch-btn w-full rounded-xl bg-[#2A528A] hover:bg-[#1D3B66] text-white font-bold text-sm sm:text-base px-4 py-3 transition">
             Czytaj w Bibliotece WOL.JW.ORG ↗
           </a>
         </article>
@@ -448,21 +471,8 @@
               Przystępne zestawienie wersetów biblijnych (Wyjścia 6:3; Psalm 83:18; Izajasza 42:8) pokazujących rolę osobistego imienia Boga.
             </p>
           </div>
-          <a href="https://www.jw.org/pl/nauki-biblijne/pytania/imi%C4%99-bo%C5%BCe/" target="_blank" rel="noopener noreferrer" class="touch-btn w-full rounded-xl bg-[#2A528A] hover:bg-[#1D3B66] text-white font-bold text-sm sm:text-base px-4 py-3 transition">
+          <a href="https://www.jw.org/pl/nauki-biblijne/pytania/imie-boze/" target="_blank" rel="noopener noreferrer" class="touch-btn w-full rounded-xl bg-[#2A528A] hover:bg-[#1D3B66] text-white font-bold text-sm sm:text-base px-4 py-3 transition">
             Przejdź do artykułu na JW.ORG ↗
-          </a>
-        </article>
-
-        <article class="bg-white rounded-2xl border border-blue-200 p-5 shadow-sm flex flex-col justify-between">
-          <div>
-            <span class="text-xs font-bold text-[#2A528A] uppercase">Biblioteka Internetowa Strażnicy</span>
-            <h3 class="font-display font-bold text-2xl text-stone-900 mt-1 mb-2">Watykańska dyrektywa z 2008 r. a imię Boże</h3>
-            <p class="text-stone-700 text-sm sm:text-base mb-4">
-              Artykuły w Bibliotece Strażnicy omawiające decyzję Watykanu z 2008 roku o wycofaniu imienia Bożego z liturgii katolickiej w świetle Pisma Świętego.
-            </p>
-          </div>
-          <a href="https://www.jw.org/pl/biblioteka/czasopisma/wp20090401/Watykan-usi%C5%82uje-wyeliminowa%C4%87-z-u%C5%BCycia-imi%C4%99-Boga/" target="_blank" rel="noopener noreferrer" class="touch-btn w-full rounded-xl bg-[#2A528A] hover:bg-[#1D3B66] text-white font-bold text-sm sm:text-base px-4 py-3 transition">
-            Zobacz artykuły na WOL.JW.ORG ↗
           </a>
         </article>
 
@@ -499,7 +509,7 @@
     <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
       <div>
         <p class="font-display font-bold text-xl text-white">Jehowa – Imię Boga w literaturze polskiej do końca XX wieku</p>
-        <p class="text-stone-400 mt-1">Literatura polska • Przekłady na język polski („Mąż z Nazaretu”) • Dekret z 2008 r. a Biblia • Źródła JW.ORG</p>
+        <p class="text-stone-400 mt-1">Literatura polska • Przekłady na język polski („Mąż z Nazaretu”) • Dekret z 2008 r. a Biblia • Dodatek C4 i źródła JW.ORG</p>
       </div>
       <a href="#" class="touch-btn px-4 py-2 rounded-xl bg-stone-800 hover:bg-stone-700 text-white font-bold transition">
         ↑ Wróć na górę
@@ -525,7 +535,7 @@
         ]
       },
 
-      // === POZOSTALI TŁUMACZE Z DZIAŁU „PRZEKŁADY NA J. POLSKI” (index2.htm) ===
+      // === POZOSTALI TŁUMACZE Z DZIAŁU „PRZEKŁADY NA J. POLSKI” ===
       { name: "Maciej Słomczyński (John Milton / William Blake)", years: "1922–1998", sortYear: 1922, role: "polski tłumacz i pisarz – przekład poematu Johna Miltona „Raj utracony” (1986) oraz poezji Williama Blake'a", era: "XX wiek", genre: "Przekład na j. polski", works: [{ title: "John Milton – Raj utracony (przełożył Maciej Słomczyński, Księga I i VII)", quote: "...który śmiał podnieść bezbożny oręż przeciwko tronowi i monarchii Jehowy... / ...jak wielki jesteś, o Jehowo, na wysokościach swoich, a Twe zamysły są nieprzeniknione!" }] },
       { name: "Maria Skibniewska (Lloyd C. Douglas)", years: "1904–1984", sortYear: 1904, role: "polska tłumaczka literatury anglojęzycznej – przekład powieści Lloyda C. Douglasa „Szata” (Instytut Wydawniczy PAX, Warszawa 1988)", era: "XX wiek", genre: "Przekład na j. polski", works: [{ title: "Lloyd C. Douglas – Szata (powieść, przełożyła Maria Skibniewska)", quote: "Polski przekład głośnej powieści biblijnej „Szata” (The Robe), w której wielokrotnie pojawia się imię Boże Jehowa." }] },
       { name: "Adam Szymanowski (Umberto Eco)", years: "1938–2001", sortYear: 1938, role: "polski tłumacz – przekład powieści Umberto Eco „Imię róży” (PIW, Warszawa)", era: "XX wiek", genre: "Przekład na j. polski", works: [{ title: "Umberto Eco – Imię róży (powieść, przełożył Adam Szymanowski)", quote: "Przekład powieści „Imię róży” na język polski z odwołaniem do imienia Bożego Jehowa." }] },
@@ -549,7 +559,7 @@
       { name: "Zofia Kierszys", years: "1921–2000", sortYear: 1921, role: "polska tłumaczka literatury angielskiej i amerykańskiej", era: "XX wiek", genre: "Przekład na j. polski", works: [{ title: "Przekłady prozy amerykańskiej i angielskiej na język polski", quote: "Polskie przekłady powieści anglojęzycznych zawierające imię Jehowa." }] },
       { name: "Jerzy Pomianowski [Michał Kaniowski]", years: "ur. 1921", sortYear: 1921, role: "polski pisarz, eseista, krytyk teatralny i tłumacz literatury rosyjskiej (m.in. Izaaka Babla)", era: "XX wiek", genre: "Przekład na j. polski", works: [{ title: "Przekłady prozy rosyjskiej (Izaak Babel) na język polski", quote: "Tłumaczenia opowiadań i dramatów z zachowaniem imienia Bożego Jehowa." }] },
 
-      // === LITERATURA POLSKA I PRZEKŁADY BIBLII (102 AUTORÓW Z GŁÓWNEJ STRONY) ===
+      // === LITERATURA POLSKA I PRZEKŁADY BIBLII ===
       { name: "Jarosław Abramow-Newerly", years: "ur. 1933", sortYear: 1933, role: "polski pisarz, kompozytor, autor tekstów piosenek i słuchowisk radiowych", era: "XX wiek", genre: "Proza", works: [{ title: "Alianci (powieść, rozdz. XXXVIII)", quote: "Z rozkoszą żując bułkę z szynką, Kaplanowicz poczuł, że dobry Jehowe* z wolna przywraca go do życia. (*Jehowe – Bóg)" }] },
       { name: "Bogusław Adamowicz", years: "1870–1944", sortYear: 1870, role: "polski poeta, prozaik i malarz okresu Młodej Polski", era: "Pozytywizm i Młoda Polska", genre: "Poezja", works: [
         { title: "Góra Mitrydata (wiersz)", quote: "O Agni, o prawieczne Fatum, o Jehowo, / Uciszcie szał zagłady, wy, coście stwarzali!..." },
@@ -601,7 +611,7 @@
       ]},
       { name: "Wespazjan Kochowski", years: "1633–1700", sortYear: 1633, role: "jeden z najwybitniejszych historyków i poetów polskiego baroku", era: "Renesans i Barok", genre: "Poezja", works: [
         { title: "Niepróżnujące próżnowanie (Pieśń XIX i XXII)", quote: "Niech się zlękną, niech się wstydzą, / Pohańbienie swoje widzą, / Niech pozna ich harda głowa, / Żeś najwyższy Ty, Jehowa! (...) Dopieroż człowiek winien z każdej miary / Wysławiać wzięte od Jehowy dary." },
-        { title: "Psalmodya polska (1695 – Psalm VII, VIII, XXVI)", quote: "Owom ja Jehowa jest! który na wolą puszczam, i w niewolę podaję; ja z Egiptu wyswobodzić mogę... Ztąd niech poznają, że Pan Imie twoje, o Jehowa!" }
+        { title: "Psalmodya polska (1695 – Psalm VII, VIII, XXVI)", quote: "Owom ja Jehowa jest! który na wolą puszczam, i w niewolę podaję; ja z Egiptu wyswobodzić mogę, i w krainę mlekiem i miodem płynącą zaprowadzić umiem... Ztąd niech poznają, że Pan Imie twoje, o Jehowa!" }
       ]},
       { name: "Leszek Kołakowski", years: "1927–2009", sortYear: 1927, role: "polski filozof, eseista, publicysta i prozaik", era: "XX wiek", genre: "Esej / Historia", works: [
         { title: "Klucz niebieski albo opowieści budujące z historii świętej zaczerpnięte", quote: "W najwyższej sferze niebios mieścił się wytworny bar, gdzie Jehowa zwykł wysłuchiwać sprawozdań z ziemi od swoich wysłanników... Salomon bowiem poczynał sobie lekkomyślnie i martwił Jehowę nad wyraz." },
